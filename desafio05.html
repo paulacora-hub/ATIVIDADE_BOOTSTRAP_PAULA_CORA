@@ -1,0 +1,278 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desafio 05 - Painel Jurídico</title>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+</head>
+
+<body class="bg-light">
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark" style="background-color: #542c35;">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">Meu Portfólio</a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#menuPrincipal">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="menuPrincipal">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Início</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="desafio01.html">Desafio 01</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="desafio02.html">Desafio 02</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="desafio03.html">Desafio 03</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="desafio04.html">Desafio 04</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="desafio05.html">Desafio 05</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Conteúdo principal -->
+    <div class="container my-5">
+
+        <div class="d-flex justify-content-between align-items-center flex-wrap gap-3 mb-4">
+
+            <div>
+                <h1 class="fw-bold" style="color: #542c35;">
+                    Painel Jurídico
+                </h1>
+
+                <p class="text-muted mb-0">
+                    Controle e acompanhamento de processos do escritório.
+                </p>
+            </div>
+
+            <!-- Botão para abrir modal -->
+            <button class="btn text-white" style="background-color: #542c35;"
+                data-bs-toggle="modal" data-bs-target="#modalCadastro">
+                + Novo Processo
+            </button>
+
+        </div>
+
+        <!-- Alerta -->
+        <div class="alert alert-warning alert-dismissible fade show" role="alert">
+
+            <strong>Atenção!</strong>
+            Existem processos aguardando análise e atualização de informações.
+
+            <button type="button" class="btn-close" data-bs-dismiss="alert"
+                aria-label="Fechar"></button>
+
+        </div>
+
+        <!-- Tabela -->
+        <div class="card shadow-sm border-0">
+
+            <div class="card-body">
+
+                <h4 class="fw-bold mb-4" style="color: #542c35;">
+                    Processos cadastrados
+                </h4>
+
+                <div class="table-responsive">
+
+                    <table class="table table-hover align-middle">
+
+                        <thead class="text-white" style="background-color: #542c35;">
+                            <tr>
+                                <th>Nº do Processo</th>
+                                <th>Cliente</th>
+                                <th>Área Jurídica</th>
+                                <th>Responsável</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+
+                            <tr>
+                                <td>2026-001</td>
+                                <td>Maria Oliveira</td>
+                                <td>Direito Civil</td>
+                                <td>Jéssica Vincenzo</td>
+                                <td>
+                                    <span class="badge bg-warning text-dark">
+                                        Pendente
+                                    </span>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>2026-002</td>
+                                <td>João Ferreira</td>
+                                <td>Direito Trabalhista</td>
+                                <td>Jéssica Vincenzo</td>
+                                <td>
+                                    <span class="badge bg-info text-dark">
+                                        Em análise
+                                    </span>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>2026-003</td>
+                                <td>Ana Martins</td>
+                                <td>Direito de Família</td>
+                                <td>Jéssica Vincenzo</td>
+                                <td>
+                                    <span class="badge bg-success">
+                                        Concluído
+                                    </span>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>2026-004</td>
+                                <td>Pedro Santos</td>
+                                <td>Direito Penal</td>
+                                <td>Jéssica Vincenzo</td>
+                                <td>
+                                    <span class="badge bg-warning text-dark">
+                                        Pendente
+                                    </span>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>2026-005</td>
+                                <td>Carolina Lima</td>
+                                <td>Direito Empresarial</td>
+                                <td>Jéssica Vincenzo</td>
+                                <td>
+                                    <span class="badge bg-info text-dark">
+                                        Em análise
+                                    </span>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>2026-006</td>
+                                <td>Lucas Almeida</td>
+                                <td>Direito do Consumidor</td>
+                                <td>Jéssica Vincenzo</td>
+                                <td>
+                                    <span class="badge bg-success">
+                                        Concluído
+                                    </span>
+                                </td>
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Modal de Cadastro -->
+    <div class="modal fade" id="modalCadastro" tabindex="-1"
+        aria-labelledby="tituloModal" aria-hidden="true">
+
+        <div class="modal-dialog modal-dialog-centered">
+
+            <div class="modal-content">
+
+                <div class="modal-header text-white" style="background-color: #542c35;">
+
+                    <h5 class="modal-title" id="tituloModal">
+                        Cadastrar Novo Processo
+                    </h5>
+
+                    <button type="button" class="btn-close btn-close-white"
+                        data-bs-dismiss="modal" aria-label="Fechar"></button>
+
+                </div>
+
+                <div class="modal-body">
+
+                    <form>
+
+                        <div class="mb-3">
+                            <label class="form-label">Número do Processo</label>
+                            <input type="text" class="form-control"
+                                placeholder="Ex: 2026-007" required>
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Nome do Cliente</label>
+                            <input type="text" class="form-control"
+                                placeholder="Digite o nome do cliente" required>
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Área Jurídica</label>
+
+                            <select class="form-select" required>
+                                <option value="" selected disabled>
+                                    Escolha uma área
+                                </option>
+                                <option>Direito Civil</option>
+                                <option>Direito Trabalhista</option>
+                                <option>Direito de Família</option>
+                                <option>Direito Penal</option>
+                                <option>Direito Empresarial</option>
+                                <option>Direito do Consumidor</option>
+                            </select>
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Status</label>
+
+                            <select class="form-select" required>
+                                <option value="" selected disabled>
+                                    Escolha o status
+                                </option>
+                                <option>Pendente</option>
+                                <option>Em análise</option>
+                                <option>Concluído</option>
+                            </select>
+                        </div>
+
+                        <button type="submit" class="btn text-white w-100"
+                            style="background-color: #542c35;">
+                            Cadastrar Processo
+                        </button>
+
+                    </form>
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- Rodapé -->
+    <footer class="text-center text-white py-3" style="background-color: #542c35;">
+        <p class="mb-0">
+            Painel Jurídico — Projeto Acadêmico
+        </p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
